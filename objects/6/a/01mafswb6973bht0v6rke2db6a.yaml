@@ -1,0 +1,28 @@
+id: "01mafswb6973bht0v6rke2db6a"
+type: "object:image"
+title: "Hafen am Abend"
+license: "cc_by"
+parent: "01maex88vjr4eyd7ydyzp92qg0"
+owner: "01maex88vj7kxdwpdwde5rh6zf"
+uploaded:
+  at: "2026-12-22"
+files:
+  - role: "main"
+    original_name: "Hafen am Abend.jpg"
+    path: "files/01maex88vj7kxdwpdwde5rh6zf/3d94cb2e4d492313c541c3de5b680beaa885509da6066eb5f72571a04a4d123d/original.jpg"
+    sha256: "3d94cb2e4d492313c541c3de5b680beaa885509da6066eb5f72571a04a4d123d"
+    mime: "image/jpeg"
+    bytes: 32422
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/01maex88vj7kxdwpdwde5rh6zf/3d94cb2e4d492313c541c3de5b680beaa885509da6066eb5f72571a04a4d123d/preview-400.9224e42bf8b3.jpg"
+        sha256: "9224e42bf8b30b9896ea2f7aa43c0ca42c7cb91b522d66ae68d88bd55ca343ea"
+        mime: "image/jpeg"
+        bytes: 6832
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
