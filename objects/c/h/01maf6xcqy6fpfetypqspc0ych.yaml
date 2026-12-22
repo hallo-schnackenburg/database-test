@@ -1,0 +1,28 @@
+id: "01maf6xcqy6fpfetypqspc0ych"
+type: "object:image"
+title: "Einmal"
+license: "cc_by"
+parent: "01maex88vjr4eyd7ydyzp92qg0"
+owner: "01maex88vj7kxdwpdwde5rh6zf"
+uploaded:
+  at: "2026-12-22"
+files:
+  - role: "main"
+    original_name: "Einmal.jpg"
+    path: "files/01maex88vj7kxdwpdwde5rh6zf/d0a95aad2e181f8773732f18ec30154b4c57e439dc2ab95d4afd7cc246f27636/original.jpg"
+    sha256: "d0a95aad2e181f8773732f18ec30154b4c57e439dc2ab95d4afd7cc246f27636"
+    mime: "image/jpeg"
+    bytes: 30342
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/01maex88vj7kxdwpdwde5rh6zf/d0a95aad2e181f8773732f18ec30154b4c57e439dc2ab95d4afd7cc246f27636/preview-400.157fb82d1537.jpg"
+        sha256: "157fb82d1537c9a951f2f062f7e6040f79eb8ada05fa0bd68ec052417d5ebcac"
+        mime: "image/jpeg"
+        bytes: 6089
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
