@@ -1,0 +1,29 @@
+id: "01maexy2sfqs2bkyqhcbtzazcr"
+type: "object:image"
+title: "Urheber"
+license: "cc_by"
+parent: "0000000000000000000000test"
+owner: "01maex88vj7kxdwpdwde5rh6zf"
+uploaded:
+  at: "2026-12-22"
+  link: "e2e"
+files:
+  - role: "main"
+    original_name: "Urheber.jpg"
+    path: "files/01maex88vj7kxdwpdwde5rh6zf/4517f86829c7238e9f536d9fc463d1b80d637a1251bd9035c712a22bf81eeaca/original.jpg"
+    sha256: "4517f86829c7238e9f536d9fc463d1b80d637a1251bd9035c712a22bf81eeaca"
+    mime: "image/jpeg"
+    bytes: 33219
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/01maex88vj7kxdwpdwde5rh6zf/4517f86829c7238e9f536d9fc463d1b80d637a1251bd9035c712a22bf81eeaca/preview-400.4198f91d24d2.jpg"
+        sha256: "4198f91d24d2b9bbf0d4b043c29e3ce341ebd6e99f73a2a002115bf775212445"
+        mime: "image/jpeg"
+        bytes: 6804
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
