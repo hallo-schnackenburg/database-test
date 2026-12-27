@@ -1,0 +1,28 @@
+id: "01mavjdcs94msd21esz49935mk"
+type: "object:image"
+title: "Zum Löschen"
+license: "cc_by"
+parent: "01maex88vjr4eyd7ydyzp92qg0"
+owner: "01maex88vj7kxdwpdwde5rh6zf"
+uploaded:
+  at: "2026-12-27"
+files:
+  - role: "main"
+    original_name: "Zum Löschen.jpg"
+    path: "files/01maex88vj7kxdwpdwde5rh6zf/756833738437b69ab7287d8859f1bbb722844c827e6650282d609ad0dd91d4bd/original.jpg"
+    sha256: "756833738437b69ab7287d8859f1bbb722844c827e6650282d609ad0dd91d4bd"
+    mime: "image/jpeg"
+    bytes: 29155
+    width: 1200
+    height: 800
+    variants:
+      - kind: "preview"
+        path: "files/01maex88vj7kxdwpdwde5rh6zf/756833738437b69ab7287d8859f1bbb722844c827e6650282d609ad0dd91d4bd/preview-400.306cce56916d.jpg"
+        sha256: "306cce56916dc5547618d24463660980e094a16aded8bc6de5635bbef6008cba"
+        mime: "image/jpeg"
+        bytes: 5966
+        width: 400
+        height: 267
+        generator:
+          name: "browser-canvas"
+          version: "2"
